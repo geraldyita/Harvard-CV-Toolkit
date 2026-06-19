@@ -1,0 +1,17 @@
+{
+  "name": "harvard-cv-toolkit",
+  "version": "1.0.0",
+  "description": "Deterministic Harvard-format CV builder. Fill a JSON, get a perfectly formatted .docx — independent of any AI model's capability.",
+  "main": "cv-builder.js",
+  "bin": {
+    "cv-builder": "cv-builder.js"
+  },
+  "scripts": {
+    "build": "node cv-builder.js cv-data.json",
+    "example": "node cv-builder.js cv-data.example.json"
+  },
+  "dependencies": {
+    "docx": "^8.5.0"
+  },
+  "license": "MIT"
+}

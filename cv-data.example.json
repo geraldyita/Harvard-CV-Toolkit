@@ -1,0 +1,78 @@
+{
+  "name": "Sample Candidate Name",
+  "contact": {
+    "phone": "(+506) 0000-0000",
+    "email": "sample.candidate@example.com",
+    "linkedin": {
+      "text": "Sample Candidate",
+      "url": "https://www.linkedin.com/in/sample-candidate"
+    },
+    "github": {
+      "text": "sample-candidate",
+      "url": "https://github.com/sample-candidate"
+    }
+  },
+  "languages": [
+    { "lang": "Spanish", "level": "Native" },
+    { "lang": "English", "level": "Advanced (C1)" }
+  ],
+  "education": [
+    {
+      "degree": "Technical Degree | Data Analytics",
+      "institution": "Example University | (Expected 2026)",
+      "relevant": "Relevant coursework: End-to-end data pipelines in Python, SQL querying and database design, exploratory data analysis (EDA), data cleaning and preprocessing, data modeling, statistical analysis, and data visualization (Power BI, Plotly)."
+    },
+    {
+      "degree": "Bachelor of Science | Field of Study",
+      "institution": "Example University | (2021)",
+      "relevant": "Relevant experience: Statistical analysis, quantitative methods, data collection and monitoring, and an applied research project involving experimental design and data-driven recommendations."
+    }
+  ],
+  "competencies": [
+    "Python (Pandas, NumPy)",
+    "SQL (PostgreSQL, SQLite)",
+    "Data Modeling & ETL",
+    "EDA & Data Cleaning",
+    "Statistical Analysis",
+    "Data Visualization (Matplotlib, Seaborn, Plotly)",
+    "Power BI",
+    "Machine Learning (Scikit-learn)",
+    "Data Quality & Validation",
+    "End-to-End Analytics Pipelines",
+    "Stakeholder Communication",
+    "Agile & Scrum"
+  ],
+  "experience": [
+    {
+      "company": "Example Company | City, Country (2023 - 2025)",
+      "title": "Job Title | Data-Oriented Angle (only if real tasks support it)",
+      "bullets": [
+        "Describe a real task using strong active verbs and data vocabulary, keeping any numbers exactly as they appear in the source CV — never invent figures.",
+        "Built and monitored operational reports/dashboards tracking key metrics, translating findings into structured recommendations for stakeholders.",
+        "Led a cross-functional team, using monitoring data to prioritize decisions and ensure consistent, high-quality outcomes."
+      ]
+    },
+    {
+      "company": "Another Example Company | City, Country (2019 - 2023)",
+      "title": "Earlier Job Title",
+      "subcontext": "Optional team/area sub-context (italic + underline). Omit if not needed.",
+      "bullets": [
+        "Applied a consistent analytical workflow: defined questions, collected and processed data, analyzed results, and delivered structured progress reports.",
+        "Optimized a real process or parameter; include a metric here ONLY if it exists in the source CV."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Project Name — Type (Tools)",
+      "description": "Include this section ONLY if the source CV has a projects section. Describe scope, methods, and real results/metrics. Never invent accuracy figures or dataset sizes."
+    }
+  ],
+  "publications": [
+    "Author, A.; Author, B. (Year). Title of the publication. Journal Name, Volume(Issue), Pages. doi:XX.XXXX/xxxxx"
+  ],
+  "development": [
+    "Certification Name — Issuing Organization",
+    "Relevant course or workshop — Organization"
+  ]
+}

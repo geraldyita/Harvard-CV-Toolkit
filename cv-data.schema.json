@@ -1,0 +1,118 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Harvard CV Data",
+  "description": "Content schema for the Harvard CV builder. The model fills this in; the builder applies all formatting deterministically. NEVER invent numbers, metrics, titles, or employers — only use facts present in the source CV.",
+  "type": "object",
+  "required": ["name", "contact", "experience"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Full name in Title Case (NEVER ALL CAPS). Example: 'Alejandro Vargas López'."
+    },
+    "contact": {
+      "type": "object",
+      "description": "Contact line. No physical address.",
+      "required": ["email"],
+      "properties": {
+        "phone": {
+          "type": "string",
+          "description": "Format: '(+506) 8860-4332'."
+        },
+        "email": { "type": "string" },
+        "linkedin": {
+          "type": "object",
+          "properties": {
+            "text": { "type": "string", "description": "Display text, e.g. the person's name." },
+            "url": { "type": "string", "description": "Full https URL." }
+          }
+        },
+        "github": {
+          "type": "object",
+          "properties": {
+            "text": { "type": "string", "description": "Display text, e.g. the username." },
+            "url": { "type": "string", "description": "Full https URL." }
+          }
+        }
+      }
+    },
+    "languages": {
+      "type": "array",
+      "description": "Rendered as a 2-column table.",
+      "items": {
+        "type": "object",
+        "required": ["lang", "level"],
+        "properties": {
+          "lang": { "type": "string", "description": "e.g. 'English'." },
+          "level": { "type": "string", "description": "e.g. 'Native', 'Advanced (C1)'." }
+        }
+      }
+    },
+    "education": {
+      "type": "array",
+      "description": "Reverse chronological.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "degree": { "type": "string", "description": "Bold line. Format: 'Degree Type | Field'." },
+          "institution": { "type": "string", "description": "Bold line. Format: 'Institution | (Status: Year)'." },
+          "relevant": { "type": "string", "description": "Plain line. 'Relevant coursework: ...' or 'Relevant experience: ...'." }
+        }
+      }
+    },
+    "competencies": {
+      "type": "array",
+      "description": "Technical skills, max 15 (rendered as a 3-column table). One short phrase each.",
+      "maxItems": 15,
+      "items": { "type": "string" }
+    },
+    "experience": {
+      "type": "array",
+      "description": "Reverse chronological work experience.",
+      "items": {
+        "type": "object",
+        "required": ["company", "title", "bullets"],
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "Bold+italic. Format: 'Company | Location (Month Year - Month Year)'."
+          },
+          "title": {
+            "type": "string",
+            "description": "Bold+italic. Honest, neutral title. May add a data angle ONLY if real tasks support it, e.g. 'Head of Production | Data-Driven Process Optimization'. NEVER invent a fake job title."
+          },
+          "subcontext": {
+            "type": "string",
+            "description": "Optional italic+underline line (team/area). Omit if not needed."
+          },
+          "bullets": {
+            "type": "array",
+            "description": "3-6 justified bullets. Active verbs. Use metrics ONLY if they exist in the source CV.",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "projects": {
+      "type": "array",
+      "description": "Include ONLY if the source CV has a projects section. Rendered with bold title.",
+      "items": {
+        "type": "object",
+        "required": ["title", "description"],
+        "properties": {
+          "title": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "publications": {
+      "type": "array",
+      "description": "Optional. Full citation strings.",
+      "items": { "type": "string" }
+    },
+    "development": {
+      "type": "array",
+      "description": "Professional development: certifications, courses, workshops. Last section.",
+      "items": { "type": "string" }
+    }
+  }
+}
